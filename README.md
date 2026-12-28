@@ -72,7 +72,7 @@ sudo systemctl start zappnews
 
 ```bash
 # Clone and install
-git clone https://github.com/yourusername/zappnews.ai.git
+git clone https://github.com/atreyakamat/zappnews.ai.git
 cd zappnews.ai
 npm install
 
